@@ -277,15 +277,19 @@ who sees your data rather than a transport detail.
 
 ## License
 
-This project is **source-available**, and is licensed under the
+This software, including its source code, is **source-available** and is licensed under the
 [PolyForm Noncommercial License 1.0.0](LICENSE).
 
 * **Noncommercial use is free.** Individuals, hobby and personal projects,
   research, education, nonprofits, and government may use, modify, and
   redistribute it at no cost, subject to the license terms.
 * **Commercial / business use requires a separate license.** Any use by or for
-  a business, or for commercial advantage, is not permitted under the
-  noncommercial license. To obtain a commercial license, reach out on Bluesky
+  a business, including internal business use, or for commercial advantage,
+  needs a separate commercial license from the copyright holder, unless the
+  noncommercial license permits it.
+* **A free copy grants no commercial permission.** Downloading, installing, or
+  copying the software at no charge does not permit commercial use.
+* **To obtain a commercial license,** contact the author on Bluesky
   at [@lestrrat.bsky.social](https://bsky.app/profile/lestrrat.bsky.social).
 
 ### Contributions
